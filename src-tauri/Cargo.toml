@@ -1,0 +1,23 @@
+[package]
+name = "hardcorez-learn"
+version = "0.6.0"
+edition = "2021"
+description = "Offline-first multi-source personal learning desktop app"
+
+[lib]
+name = "hardcorez_learn_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", features = ["serde"] }
+sha2 = "0.10"
+rfd = { version = "0.15", default-features = false }
+zip = { version = "2.2", default-features = false, features = ["deflate"] }
+reqwest = { version = "0.12", default-features = false, features = ["default-tls", "json"] }

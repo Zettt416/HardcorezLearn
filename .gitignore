@@ -1,0 +1,11 @@
+node_modules/
+dist/
+src-tauri/target/
+*.db
+*.db-wal
+*.db-shm
+.DS_Store
+.env
+.env.*
+*.log
+src-tauri/.cargo/config.toml
